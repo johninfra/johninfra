@@ -1,6 +1,6 @@
 # John Tyler
 
-**PIM / PAM Engineer | IAM Analyst | Microsoft Entra ID & Azure Security**
+**Cloud Engineer | IAM Analyst | PIM/PAM | Microsoft Entra ID & Azure Security**
 
 Identity and privileged access management practitioner focused on Microsoft Entra Privileged Identity Management (PIM), just-in-time privileged access, Azure RBAC, Conditional Access, and identity governance. I bring three years of professional IT support experience alongside hands-on Azure/Entra labs that implement, monitor, and validate privileged-access controls. My work combines operational troubleshooting with cloud security automation and documented evidence.
 
