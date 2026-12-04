@@ -13,7 +13,7 @@ I build practical projects around **Conditional Access, MFA, Privileged Identity
 - **CompTIA Security+** (SY0-701)
 - **CompTIA A+**
 - **A.S., Computer Information Systems**
-- **B.S., Computer Information Systems — Cloud track** (in progress)
+- **B.S., Computer Information Systems — Cloud track** 
 
 ## Core Skills
 
