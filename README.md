@@ -1,10 +1,8 @@
 # John Tyler
 
-**Cloud Engineer | IAM Analyst | PIM/PAM | Microsoft Entra ID & Azure Security**
+# John Tyler — Identity & Access Management | Microsoft Entra ID · Azure · Security Automation
 
-Identity and privileged access management practitioner focused on Microsoft Entra Privileged Identity Management (PIM), just-in-time privileged access, Azure RBAC, Conditional Access, and identity governance. I bring three years of professional IT support experience alongside hands-on Azure/Entra labs that implement, monitor, and validate privileged-access controls. My work combines operational troubleshooting with cloud security automation and documented evidence.
-
-I build practical projects around **Conditional Access, MFA, Privileged Identity Management (PIM), just-in-time access, Azure RBAC, identity monitoring, and administrative automation**. Each project emphasizes implementation, validation, troubleshooting, and clear technical documentation.
+I'm an IT and identity professional focused on securing access in Microsoft cloud environments. My work experience covers end-user and identity support across Entra ID, Active Directory, Intune, Defender, and Microsoft 365: provisioning and deprovisioning, MFA, device compliance, and alert response. In my own Azure tenant I build and document labs on privileged access (PIM/JIT), Conditional Access, phishing-resistant MFA, KQL sign-in monitoring, and Microsoft Graph automation. Each repo explains its architecture, how I validated it, and how I troubleshot it. I hold CompTIA Security+, I'm pursuing AZ-104 and SC-300, and I'm finishing a B.S. in Computer Information Systems with a cloud concentration.
 
 [Portfolio](https://johncalvintyler.com) · [All repositories](https://github.com/johninfra?tab=repositories) · [CyberOps Triage Lab](https://johninfra.github.io/cyberops-triage-lab/)
 
