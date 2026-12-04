@@ -6,13 +6,6 @@ I'm an IT and identity professional focused on securing access in Microsoft clou
 
 [Portfolio](https://johncalvintyler.com) · [All repositories](https://github.com/johninfra?tab=repositories) · [CyberOps Triage Lab](https://johninfra.github.io/cyberops-triage-lab/)
 
-## Credentials
-
-- **CompTIA Security+** (SY0-701)
-- **CompTIA A+**
-- **A.S., Computer Information Systems**
-- **B.S., Computer Information Systems — Cloud track** 
-
 ## Core Skills
 
 | Area | Technologies & practices |
