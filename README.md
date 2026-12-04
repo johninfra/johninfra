@@ -2,7 +2,7 @@
 
 # John Tyler — IT Support & IAM Specialist | Microsoft 365, Entra ID, Azure, Intune, Active Directory | Tier 2 Support, User Provisioning, MFA, Conditional Access | Security+ | PowerShell
 
-I'm an IT and identity professional focused on securing access in Microsoft cloud environments. My work experience covers end-user and identity support across Entra ID, Active Directory, Intune, Defender, and Microsoft 365: provisioning and deprovisioning, MFA, device compliance, and alert response. In my own Azure tenant I build and document labs on privileged access (PIM/JIT), Conditional Access, phishing-resistant MFA, KQL sign-in monitoring, and Microsoft Graph automation. Each repo explains its architecture, how I validated it, and how I troubleshot it.
+I'm an IT and identity professional focused on securing access in Microsoft cloud environments. My work experience covers end-user and identity support across Entra ID, Active Directory, Intune, Defender, and Microsoft 365: provisioning and deprovisioning, MFA, device compliance, and alert response. In my own Azure tenant I build and document labs on privileged access (PIM/JIT), Conditional Access, phishing-resistant MFA, KQL sign-in monitoring, and Microsoft Graph and cloud automation. Each repo explains its architecture, how I validated it, and how I troubleshot it.
 
 [Portfolio](https://johncalvintyler.com) · [All repositories](https://github.com/johninfra?tab=repositories) · [CyberOps Triage Lab](https://johninfra.github.io/cyberops-triage-lab/)
 
