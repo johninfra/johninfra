@@ -46,7 +46,7 @@ A complete directory of my **22 public repositories**, grouped by engineering do
 | [azure-pim-jit-rbac-activation-lab](https://github.com/johninfra/azure-pim-jit-rbac-activation-lab) | Time-limited Azure RBAC elevation |
 | [azure-mfa-rbac-lifecycle-administration](https://github.com/johninfra/azure-mfa-rbac-lifecycle-administration) | MFA, RBAC, and access lifecycle |
 
-### Azure, Infrastructure & Automation
+### Azure, Infrastructure, & Automation
 
 | Repository | Focus |
 | --- | --- |
@@ -56,7 +56,7 @@ A complete directory of my **22 public repositories**, grouped by engineering do
 | [azure-static-web-apps-cicd-lab](https://github.com/johninfra/azure-static-web-apps-cicd-lab) | Azure Static Web Apps deployment and CI/CD |
 | [windows-it-diagnostic-toolkit](https://github.com/johninfra/windows-it-diagnostic-toolkit) | Windows troubleshooting and diagnostic tooling |
 
-### Cybersecurity, SOC & Training
+### Cybersecurity, SOC, & Training
 
 | Repository | Focus |
 | --- | --- |
@@ -65,7 +65,7 @@ A complete directory of my **22 public repositories**, grouped by engineering do
 | [security-plus-command-center](https://github.com/johninfra/security-plus-command-center) | Security+ practice application and learning resources |
 | [private-wealth-cybersecurity-command-center](https://github.com/johninfra/private-wealth-cybersecurity-command-center) | Security-oriented dashboard project |
 
-### IT Operations, Learning & Portfolio
+### IT Operations, Learning, & Portfolio
 
 | Repository | Focus |
 | --- | --- |
