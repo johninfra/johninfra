@@ -1,6 +1,12 @@
 # John Tyler
 
-I'm an IT and cybersecurity professional focused on securing access in cloud environments. My work experience covers end-user and identity support across Entra ID, Active Directory, Defender, and Microsoft 365: provisioning and deprovisioning, MFA, and alert response. In my own Azure tenant I build and document labs on privileged access (PIM/JIT), Conditional Access, phishing-resistant MFA, KQL sign-in monitoring, and Microsoft Graph and cloud automation. Each repo explains its architecture, how I validated it, and how I troubleshot it.
+I'm an **Identity and Access Management (IAM) professional** specializing in Microsoft Entra ID, Active Directory, and cloud identity security. My experience includes identity lifecycle management, access provisioning and deprovisioning, authentication, MFA, access governance, and identity troubleshooting across Microsoft environments.
+
+My technical focus includes **Microsoft Entra ID, Privileged Identity Management (PIM), Just-in-Time (JIT) access, Conditional Access, Role-Based Access Control (RBAC), FIDO2 authentication, and identity governance**. Through hands-on Azure engineering projects, I design, implement, test, and document security controls that enforce least privilege, reduce standing administrative access, strengthen authentication, and improve identity visibility.
+
+I also develop automation and monitoring solutions using PowerShell, Microsoft Graph, Azure, and KQL to support identity administration, privileged access monitoring, and security operations.
+
+My approach combines practical IT operations experience with hands-on IAM engineering, emphasizing secure implementation, technical validation, troubleshooting, and clear documentation.
 
 [Portfolio](https://johncalvintyler.com) · [All repositories](https://github.com/johninfra?tab=repositories) · [CyberOps Triage Lab](https://johninfra.github.io/cyberops-triage-lab/)
 
@@ -8,7 +14,7 @@ I'm an IT and cybersecurity professional focused on securing access in cloud env
 
 | Area | Technologies & practices |
 | --- | --- |
-| **Identity & access management** | Microsoft Entra ID, Active Directory, Microsoft 365, user/group lifecycle, MFA, Conditional Access, PIM, JIT access, access reviews, RBAC, least privilege |
+| **Identity & access management** | Microsoft Entra ID, Active Directory, Azure, Microsoft 365, user/group lifecycle, MFA, Conditional Access, PIM, JIT access, access reviews, RBAC, least privilege |
 | **Cloud administration** | Microsoft Azure, resource groups, virtual networks, NSGs, Azure Policy, Azure Monitor, Log Analytics, Azure Static Web Apps |
 | **Automation & development** | PowerShell, Azure CLI, Microsoft Graph, Git, GitHub Actions, OIDC federation, JavaScript, TypeScript |
 | **Security operations** | KQL, sign-in and audit-log analysis, privileged-access monitoring, Splunk, Windows Event Logs, incident triage |
