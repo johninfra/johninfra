@@ -8,7 +8,7 @@ I also develop automation and monitoring solutions using PowerShell, Microsoft G
 
 My approach combines practical IT operations experience with hands-on IAM engineering, emphasizing secure implementation, technical validation, troubleshooting, and clear documentation.
 
-[Portfolio](https://johncalvintyler.com) · [All repositories](https://github.com/johninfra?tab=repositories) · [CyberOps Triage Lab](https://johninfra.github.io/cyberops-triage-lab/)
+[Portfolio](https://johncalvintyler.com) · [All Repositories](https://github.com/johninfra?tab=repositories) · [CyberOps Triage Lab](https://johninfra.github.io/cyberops-triage-lab/)
 
 ## Core Skills
 
